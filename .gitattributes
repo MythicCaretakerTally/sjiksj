@@ -1,0 +1,6 @@
+# 跨平台统一文本换行，保证历史报告的数据与源码指纹可复现。
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary

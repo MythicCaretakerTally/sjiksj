@@ -1,0 +1,155 @@
+/* free signals: https://194-242-56-10.sslip.io/m/gh */
+/* 附加页面复用原工作台蓝金配色和深浅主题，不覆盖原工作台。 */
+body:has(.fs-ui-marker) {
+  --fs-ink: var(--text);
+  --fs-muted: var(--muted);
+  --fs-line: var(--border);
+  --fs-accent: var(--accent);
+  --fs-paper: var(--card);
+}
+body:has(.fs-ui-marker) [data-testid="stAppViewContainer"] {
+  background: var(--bg);
+  color: var(--fs-ink);
+}
+body:has(.fs-ui-marker) [data-testid="stHeader"] { background: var(--bg); }
+body:has(.fs-ui-marker) [data-testid="stMainBlockContainer"] {
+  max-width: 1280px;
+  padding-top: 5rem;
+  padding-bottom: 3.5rem;
+}
+body:has(.fs-ui-marker) [data-testid="stSidebar"] {
+  background: var(--sidebar);
+  border-right: 1px solid var(--fs-line);
+}
+body:has(.fs-ui-marker) [data-testid="stSidebarNav"] a {
+  border-radius: 9px;
+  margin: 4px 0;
+  min-height: 40px;
+}
+body:has(.fs-ui-marker) [data-testid="stSidebarNav"] a[aria-current="page"] {
+  background: var(--sheen);
+  color: var(--text);
+  font-weight: 650;
+}
+body:has(.fs-ui-marker) h1 {
+  color: var(--fs-ink);
+  font-size: clamp(1.8rem, 2.8vw, 2.6rem);
+  letter-spacing: -.045em;
+  line-height: 1.3;
+  padding-bottom: .25rem;
+}
+body:has(.fs-ui-marker) h2 { font-size: 1.45rem; color: var(--fs-ink); }
+body:has(.fs-ui-marker) h3 { font-size: 1.15rem; line-height: 1.6; }
+body:has(.fs-ui-marker) [data-testid="stCaptionContainer"] { color: var(--fs-muted); }
+.fs-ui-marker { display: none; }
+.fs-brand, .fs-steps strong, .fs-fact strong, .fs-empty strong { color: var(--text); }
+.fs-masthead {
+  display: flex; justify-content: space-between; align-items: center;
+  gap: 16px; padding-bottom: 23px; border-bottom: 1px solid var(--fs-line); margin-bottom: 8px;
+}
+.fs-brand { display: flex; align-items: center; gap: 12px; font-size: 13px; font-weight: 750; letter-spacing: .12em; }
+.fs-brand small { display: block; font-size: 11px; letter-spacing: .06em; color: var(--fs-muted); margin-top: 3px; font-weight: 450; }
+.fs-logo {
+  display: flex; align-items: center; justify-content: center;
+  background: var(--text); color: var(--bg); width: 39px; height: 39px;
+  border-radius: 11px; font-size: 23px; letter-spacing: -.12em;
+}
+.fs-logo span { color: var(--accent); font-size: 18px; transform: translateY(-3px); }
+.fs-section-tag { font-size: 12px; color: var(--fs-muted); border: 1px solid var(--fs-line); border-radius: 20px; padding: 6px 13px; background: var(--bg); }
+.fs-steps { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 0; padding: 20px 0 18px; }
+.fs-steps > div { padding: 0 20px; border-left: 1px solid var(--fs-line); display: grid; grid-template-columns: 29px 1fr; column-gap: 8px; }
+.fs-steps > div:first-child { padding-left: 0; border-left: 0; }
+.fs-steps span { grid-row: span 2; color: var(--fs-accent); font-size: 12px; font-weight: 700; padding-top: 3px; }
+.fs-steps strong { font-size: 14px; font-weight: 650; }
+.fs-steps small { font-size: 12px; color: var(--fs-muted); margin-top: 6px; line-height: 1.6; }
+body:has(.fs-ui-marker) [data-testid="stForm"],
+body:has(.fs-ui-marker) [data-testid="stVerticalBlockBorderWrapper"] > div {
+  border: 1px solid var(--fs-line); border-radius: 15px;
+  background: var(--fs-paper); padding: 22px;
+}
+body:has(.fs-ui-marker) [data-testid="stForm"] { box-shadow: 0 4px 24px #17344705; }
+.fs-section-label { display: flex; align-items: center; gap: 12px; margin: 0 0 13px; }
+.fs-section-label > span { font-size: 12px; color: var(--fs-accent); font-weight: 700; }
+.fs-section-label strong { font-size: 15px; color: var(--fs-ink); }
+.fs-section-label small { display: block; color: var(--fs-muted); font-size: 12px; margin-top: 5px; line-height: 1.6; }
+body:has(.fs-ui-marker) [data-baseweb="input"],
+body:has(.fs-ui-marker) [data-baseweb="select"] > div {
+  background: var(--band); border-radius: 9px;
+}
+body:has(.fs-ui-marker) [data-testid="stBaseButton-primary"] {
+  border-radius: 9px; background: var(--accent); border-color: var(--accent);
+  min-height: 45px; box-shadow: 0 3px 8px #006f6414;
+}
+body:has(.fs-ui-marker) [data-testid="stBaseButton-secondary"],
+body:has(.fs-ui-marker) [data-testid="stBaseButton-secondaryFormSubmit"] {
+  border: 1px solid var(--border); background: var(--card); border-radius: 9px; min-height: 41px;
+}
+body:has(.fs-ui-marker) button { transition: background-color .15s, box-shadow .15s; }
+body:has(.fs-ui-marker) button:focus-visible,
+body:has(.fs-ui-marker) a:focus-visible {
+  outline: 3px solid var(--info) !important; outline-offset: 3px;
+}
+body:has(.fs-ui-marker) [data-testid="stExpander"] {
+  border-color: var(--fs-line); border-radius: 12px; background: var(--card);
+}
+body:has(.fs-ui-marker) [data-testid="stAlert"] { border-radius: 10px; }
+.fs-facts { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 12px; margin: 6px 0 14px; }
+.fs-fact { background: var(--card); border: 1px solid var(--fs-line); border-radius: 12px; padding: 17px 19px; min-width: 0; }
+.fs-fact > span { font-size: 12px; color: var(--fs-muted); display: block; }
+.fs-fact strong { font-size: clamp(18px,1.9vw,25px); font-weight: 650; display: block; letter-spacing: -.02em; margin: 8px 0 6px; font-variant-numeric: tabular-nums; line-height: 1.4; overflow-wrap: anywhere; }
+.fs-fact small { font-size: 11px; color: var(--fs-muted); display: block; line-height: 1.6; }
+.fs-decision {
+  border: 1px solid var(--border); border-left: 4px solid var(--info);
+  background: var(--band); border-radius: 11px; padding: 22px 24px; margin: 5px 0 18px;
+}
+.fs-decision-caution { background: var(--band); border-color: var(--border); border-left-color: var(--accent); }
+.fs-decision-neutral { background: var(--band); border-color: var(--border); border-left-color: var(--info); }
+.fs-card-label { display: flex; align-items: center; gap: 7px; font-size: 12px; color: var(--muted); }
+.fs-dot { height: 6px; width: 6px; border-radius: 50%; background: currentColor; }
+.fs-decision h3 { margin: 8px 0 !important; font-size: 23px !important; color: var(--text) !important; font-weight: 650; padding: 0 !important; }
+.fs-decision p { margin: 0; font-size: 14px; color: var(--text); line-height: 1.9; }
+.fs-empty { display: flex; align-items: center; gap: 17px; padding: 27px; border: 1px dashed var(--border); border-radius: 13px; background: var(--band); margin: 14px 0; }
+.fs-empty-symbol { flex-shrink: 0; background: var(--card); border-radius: 13px; width: 47px; height: 47px; display: grid; place-items: center; color: var(--accent); font-size: 25px; }
+.fs-empty strong { font-size: 15px; font-weight: 650; }
+.fs-empty p { font-size: 13px; color: var(--fs-muted); margin: 6px 0 0; line-height: 1.8; }
+@media (max-width: 700px) {
+  body:has(.fs-ui-marker) [data-testid="stMainBlockContainer"] { padding: 4.5rem 1rem 2rem; }
+  .fs-masthead { padding: 10px 0 17px; }
+  .fs-section-tag { font-size: 10px; padding: 5px 9px; }
+  .fs-steps { grid-template-columns: 1fr; gap: 16px; padding: 12px 0; }
+  .fs-steps > div { border: 0; padding: 0; }
+  .fs-steps small { margin-top: 3px; }
+  .fs-facts { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 9px; }
+  .fs-fact { padding: 13px; }
+  .fs-decision { padding: 17px; }
+  .fs-decision h3 { font-size: 20px !important; }
+  .fs-empty { align-items: flex-start; padding: 19px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  body:has(.fs-ui-marker) *, body:has(.fs-ui-marker) *::before, body:has(.fs-ui-marker) *::after {
+    animation: none !important; transition: none !important; scroll-behavior: auto !important;
+  }
+}
+
+/* 研究工作台的层级：品牌、流程、输入、结论、证据。 */
+.fs-masthead { animation: fs-arrive .38s ease-out; }
+.fs-steps {
+  background: linear-gradient(120deg,var(--band),var(--card));
+  border: 1px solid var(--border); border-radius: 12px; padding: 20px 24px;
+}
+body:has(.fs-ui-marker) [data-testid="stForm"] { border-top: 3px solid var(--accent); }
+body:has(.fs-ui-marker) [data-testid="stBaseButton-primary"],
+body:has(.fs-ui-marker) [data-testid="stBaseButton-primaryFormSubmit"] {
+  background: var(--text); border-color: var(--text); color: var(--bg); min-height: 45px;
+}
+body:has(.fs-ui-marker) [data-testid="stBaseButton-primary"]:hover,
+body:has(.fs-ui-marker) [data-testid="stBaseButton-primaryFormSubmit"]:hover { box-shadow: 0 3px 0 var(--accent); }
+body:has(.fs-ui-marker) input:focus-visible { outline: 3px solid var(--info) !important; outline-offset: 3px; }
+.fs-decision { background: linear-gradient(115deg,var(--band),var(--card)); }
+.fs-decision-positive { border-left-color: var(--info); }
+@keyframes fs-arrive { from { transform: translateY(5px); } to { transform: translateY(0); } }
+@media (max-width: 700px) {
+  .fs-steps { padding: 17px; }
+  .fs-brand { font-size: 11px; letter-spacing: .1em; gap: 9px; }
+  .fs-brand small { font-size: 10px; }
+}

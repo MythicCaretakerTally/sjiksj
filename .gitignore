@@ -1,0 +1,107 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# ---------------- Python ----------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# 虚拟环境
+.venv/
+venv/
+ENV/
+env/
+.python-version
+
+# ---------------- 测试 / 覆盖率 ----------------
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+.hypothesis/
+
+# ---------------- 类型检查 / 缓存 ----------------
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.ruff_cache/
+.pytype/
+
+# ---------------- IDE ----------------
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------------- Jupyter ----------------
+.ipynb_checkpoints/
+
+# ---------------- 本项目专属 ----------------
+# 数据缓存（体积大且可重新拉取，不入库）
+# 注意：写成 `data/cache/*` 而不是 `data/cache/`，
+# 这样目录本身不被忽略，才能用 `!` 把 .gitkeep 加回来。
+data/cache/*
+!data/cache/.gitkeep
+data/*.csv
+data/*.parquet
+
+# 训练好的模型文件
+models/*
+!models/.gitkeep
+*.pkl
+*.joblib
+*.lgb
+*.model
+
+# 截图/调试用的临时脚本副本（由外部工具生成，用完即删）
+_shot_app.py
+_shot_*.png
+
+# 本地双击启动器（仅本机使用，不入库）
+一键启动.cmd
+
+# 本地研究、页面截图和个人分析报告不自动入库。
+# 以下例外仅保留自带离线样例的可复现实验。
+original-snapshot.json
+reports/*
+!reports/benchmark.md
+!reports/benchmark.csv
+!reports/manifest.json
+!reports/*_development.csv
+!reports/*_predictions.csv
+!reports/*_ledger.csv
+!reports/upgrade-v2/
+reports/upgrade-v2/*
+!reports/upgrade-v2/benchmark.md
+!reports/upgrade-v2/benchmark.csv
+!reports/upgrade-v2/manifest.json
+!reports/upgrade-v2/*_development.csv
+!reports/upgrade-v2/*_predictions.csv
+!reports/upgrade-v2/*_ledger.csv
+
+# 注意：examples/sample_data/ 下的离线样例数据**需要提交**，
+# 它是「断网也能跑通」和 CI 离线测试的基础，请不要加入忽略列表。
